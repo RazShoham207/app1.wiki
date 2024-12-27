@@ -44,10 +44,10 @@ Get logs for all pods with a specific label
 
 **Useful links**
 
-> [Overview of kubectl](https://go.microsoft.com/fwlink/?linkid=2135816)
+*   [Overview of kubectl](https://go.microsoft.com/fwlink/?linkid=2135816)
 
-> [Getting started with kubectl](https://go.microsoft.com/fwlink/?linkid=2135746)
+*   [Getting started with kubectl](https://go.microsoft.com/fwlink/?linkid=2135746)
 
-> [Kubectl cheat sheet](https://go.microsoft.com/fwlink/?linkid=2135748)
+*   [Kubectl cheat sheet](https://go.microsoft.com/fwlink/?linkid=2135748)
 
-> [Kubectl reference](https://go.microsoft.com/fwlink/?linkid=2135818)
+*   [Kubectl reference](https://go.microsoft.com/fwlink/?linkid=2135818)
