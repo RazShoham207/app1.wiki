@@ -12,7 +12,8 @@ Connect to your cluster using command line tooling to interact directly with clu
 **2** Run the following commands:
 
 Login to your azure account
-`az login`
+
+`az login` - Select relevant account and click **Continue**
 
 Set the cluster subscription
 
