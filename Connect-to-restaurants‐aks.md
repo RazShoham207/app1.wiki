@@ -11,19 +11,24 @@ Connect to your cluster using command line tooling to interact directly with clu
 
 **2** Run the following commands:
 
-Login to your azure account
+### Login to your azure account
 
 `az login` - Select relevant account and click **Continue**
 
-Set the cluster subscription
+Select the account you want to log in with. For more information on login with Azure CLI, see https://go.microsoft.com/fwlink/?linkid=2271136
+
+Select a subscription and tenant (Type a number or Enter for no changes)
+
+
+### Set the cluster subscription
 
 `az account set --subscription 80fab2d0-ef24-4ff6-a7ed-02a816eee488`
 
-Download cluster credentials
+### Download cluster credentials
 
 `az aks get-credentials --resource-group restaurants-rg --name restaurants-aks --overwrite-existing`
 
-**Sample commands**
+### Sample commands
 
 Once you have run the command above to connect to the cluster, you can run any **kubectl** commands. Here are a few examples of useful commands you can try.
 
@@ -43,7 +48,7 @@ Get logs for all pods with a specific label
 
 `kubectl logs -l <label-key>=<label-value>`
 
-**Useful links**
+## Useful links
 
 *   [Overview of kubectl](https://go.microsoft.com/fwlink/?linkid=2135816)
 
