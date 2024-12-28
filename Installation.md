@@ -1,4 +1,8 @@
-Installation:
+# Installation:
+
+## Pre prerequisites
+
+Azure subscription
 
 Copy the repo
 
