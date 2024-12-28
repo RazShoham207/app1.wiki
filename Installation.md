@@ -885,3 +885,4 @@ ingress.networking.k8s.io/restaurants-app-ingress patched (no change)
 ### Total Duration: 0 hours, 10 minutes, and 40 seconds
 PS /home/raz> `
 
+openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout tls.key -out tls.crt -subj "/<External IP>"
