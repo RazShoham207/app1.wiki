@@ -18,6 +18,8 @@ Copy the installation files to Bash terminal in the Azure portal:
 Run script and verify there are no errors
 
 Create GitHub secrets + take the username and password of the ACR and update it in the secrets
+![image](https://github.com/user-attachments/assets/03627b5f-b390-41cd-ad9b-70c781f5f64d)
+
 ![image](https://github.com/user-attachments/assets/5f0154a7-092a-43a4-b20f-1d63b6ec4469)
 
 
