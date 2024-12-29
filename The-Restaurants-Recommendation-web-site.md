@@ -3,11 +3,14 @@ This GitHub repository includes the following modules:
 - This module includes the Terraform files and [run-terraform.sh](https://github.com/RazShoham207/app1/blob/http_connection/Terraform-aks-acr-restaurants/run-terraform.sh) script that mange the installation of all the required Azure resources.
 The installation process creates:
 * DevOps-rg resource group with the following resources:
+![image](https://github.com/user-attachments/assets/7fbf2379-d354-4814-9e48-df4127b91883)
 
-TBD - picture of the Azure portal
 * Restaurants-rg resource group with the following resources:
+![image](https://github.com/user-attachments/assets/82d7487d-b96e-4992-97c4-22bb8dc5bd22)
 
-TBD - picture of the Azure portal
+* MC_restaurants-rg_restaurants-aks_eastus resource group with the following resources:
+![image](https://github.com/user-attachments/assets/0e081657-5de0-4c23-932e-e14e73949ae4)
+
 
 2. [workflows](https://github.com/RazShoham207/app1/tree/http_connection/.github/workflows)
 - This module includes the [deploy.yml](https://github.com/RazShoham207/app1/blob/http_connection/.github/workflows/deploy.yml) pipeline that mange the following:
