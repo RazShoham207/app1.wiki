@@ -12,6 +12,7 @@ Before you start the installation:
 * Select [Microsoft Entra ID](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview)
 * Select **Add** --> **App registration**
 ![image](https://github.com/user-attachments/assets/93dc7292-74bb-48e2-882e-2b2fd2becef4)
+* In the **Name** field write: **restaurants-sp**
 * Select the proper **Supported account types** for you or keep the default and click on 
 ![image](https://github.com/user-attachments/assets/b2ad127b-f34f-4955-914d-8d3c60a13117)
 
