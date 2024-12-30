@@ -7,6 +7,7 @@ Before you start the installation:
 2. Clone the [RazShoham207/app1 repository from GitHub](https://github.com/RazShoham207/app1), by running:
 
 `git clone https://github.com/RazShoham207/app1.git`
+
 3. Add **App registration** in the Microsoft Entra ID
 * Login to the [Azure portal](https://portal.azure.com/#home)
 * Select [Microsoft Entra ID](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview)
@@ -15,6 +16,28 @@ Before you start the installation:
 * In the **Name** field write: **restaurants-sp**
 * Select the proper **Supported account types** for you or keep the default and click on 
 ![image](https://github.com/user-attachments/assets/b2ad127b-f34f-4955-914d-8d3c60a13117)
+
+4. Add a **Client secret** to the **restaurants-sp** application
+* Select the  new **restaurants-sp** application and then click on 
+![image](https://github.com/user-attachments/assets/cb4166d5-161b-4879-8f54-78980a9373d2)
+in the left menu
+* Click on 
+![image](https://github.com/user-attachments/assets/5b06ba7b-1cc7-4260-a7b1-f25ded5311df)
+* Add Description (for exampe: restaurants-sp-secret), choose Expires and click 
+![image](https://github.com/user-attachments/assets/1d77613a-ae56-4689-97b3-ac0a3e0c7444)
+
+
+
+4. Update the following variables in the **run-terraform.sh** script which was cloned from the repo:
+# Variables
+SUBSCRIPTION_ID="80fab2d0-ef24-4ff6-a7ed-02a816eee488"
+DEVOPS_RESOURCE_GROUP_NAME="DevOps-rg"
+STORAGE_ACCOUNT_NAME="restaurantstfstatesa"
+CONTAINER_NAME="tfstate"
+RESTAURANTS_RESOURCE_GROUP_NAME="Restaurants-rg"
+CLIENT_ID="8b1fe80d-d185-45dc-b711-6e1c6ad0b243"
+CLIENT_SECRET_ID="049826ab-53a8-4b5b-98e6-5de12dfca703"
+TENANT_ID="339e2a15-710e-4162-ab7e-8d1199b663b9"
 
  
 
