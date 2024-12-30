@@ -90,6 +90,15 @@ Perform git push
 
 Check the CI / CD process
 
+Add the **AcrPull** permission to the **restaurants-sp** service principal on the **restaurantsacr** Azure Container Registry
+![image](https://github.com/user-attachments/assets/89140fb3-ecfe-47bc-a536-82bfb82839dc)
+![image](https://github.com/user-attachments/assets/9efdc5fe-8071-436f-a2e6-ebdac20dd379)
+or
+![image](https://github.com/user-attachments/assets/e4a3265c-e9cb-4c89-8d42-c536ef831ffa)
+
+
+
+
 find the external IP of the load balancer
 
 Build the URL and test the application in the browser
