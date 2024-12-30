@@ -1,10 +1,10 @@
 # Installation:
 
-## Pre prerequisites
+## Prerequisites
 
-Azure subscription
-
-Clone the repo
+Before you start the installation:
+1. Verify you have the Azure subscription ID
+2. Clone the [RazShoham207/app1 repository from GitHub](https://github.com/RazShoham207/app1.git)
 
 Update the subscription id in the scripts
 
