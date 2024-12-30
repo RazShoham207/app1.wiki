@@ -3,11 +3,8 @@
 ## Prerequisites
 
 Before you start the installation:
-1. Verify you have the Azure subscription ID
-2. Clone the [RazShoham207/app1 repository from GitHub](https://github.com/RazShoham207/app1), by running:
-
-`git clone https://github.com/RazShoham207/app1.git`
-
+1. Verify you have the **Azure Subscription ID**
+2. Clone the [RazShoham207/app1 repository from GitHub](https://github.com/RazShoham207/app1), by running: `git clone https://github.com/RazShoham207/app1.git`
 3. Add **App registration** in the Microsoft Entra ID
 * Login to the [Azure portal](https://portal.azure.com/#home)
 * Select [Microsoft Entra ID](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview)
