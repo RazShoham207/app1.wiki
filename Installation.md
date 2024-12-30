@@ -64,6 +64,11 @@ Save the role assignment.
 
 Update the subscription id in the scripts
 
+7. Open Bash terminal from the Azure portal and run **az login** command
+![image](https://github.com/user-attachments/assets/2e82b406-7135-4758-ae0c-350cf20241e1)
+
+
+
 Copy the installation files to Bash terminal in the Azure portal:
 ![image](https://github.com/user-attachments/assets/fcd7d2a2-c186-4db7-bfad-e68974d143c3)
 ![image](https://github.com/user-attachments/assets/6845b512-c252-42ce-9e89-3a4c0f2ada86)
