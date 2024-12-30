@@ -28,7 +28,25 @@ in the left menu
 * Add Description (for exampe: restaurants-sp-secret), choose Expires and click 
 ![image](https://github.com/user-attachments/assets/1d77613a-ae56-4689-97b3-ac0a3e0c7444)
 
-4. Update the following variables in the **run-terraform.sh** and the **main.tf** files which were cloned from the repo:
+5. Associate the **restaurants-sp** application with the Azure subscriptions
+
+Check Subscription Association: Ensure that the Service Principal (8b1fe80d-d185-45dc-b711-6e1c6ad0b243) is associated with at least one Azure subscription. You can do this by assigning the Service Principal to a role within a subscription. Here’s how:
+
+Go to the Azure Portal and sign in.
+
+Navigate to your subscription.
+
+Click on "Access control (IAM)".
+
+Click on "Add" and then select "Add role assignment".
+
+Choose a role that provides the necessary permissions (e.g., Contributor).
+
+Select "Azure AD user, group, or service principal" and search for the Service Principal by its name **restaurants-sp**.
+
+Save the role assignment.
+
+6. Update the following variables in the **run-terraform.sh** script file which was cloned from the repo:
 
 * SUBSCRIPTION_ID="80fab2d0-ef24-4ff6-a7ed-02a816eee488"
 * DEVOPS_RESOURCE_GROUP_NAME="DevOps-rg"
