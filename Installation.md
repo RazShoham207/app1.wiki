@@ -7,6 +7,18 @@ Before you start the installation:
 2. Clone the [RazShoham207/app1 repository from GitHub](https://github.com/RazShoham207/app1), by running:
 
 `git clone https://github.com/RazShoham207/app1.git`
+3. Add **App registration** in the Microsoft Entra ID
+* Login to the [Azure portal](https://portal.azure.com/#home)
+* Select [Microsoft Entra ID](https://portal.azure.com/#view/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/~/Overview)
+* Select **Add** --> **App registration**
+![image](https://github.com/user-attachments/assets/93dc7292-74bb-48e2-882e-2b2fd2becef4)
+* Select the proper **Supported account types** for you or keep the default and click on 
+![image](https://github.com/user-attachments/assets/b2ad127b-f34f-4955-914d-8d3c60a13117)
+
+ 
+
+
+
 
 Update the subscription id in the scripts
 
