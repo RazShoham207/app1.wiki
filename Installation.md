@@ -39,26 +39,28 @@ in the left menu
 * STORAGE_ACCOUNT_NAME="restaurantstfstatesa"
 * CONTAINER_NAME="tfstate"
 * RESTAURANTS_RESOURCE_GROUP_NAME="Restaurants-rg"
-* RESTAURANTS_RESOURCE_GROUP_LOCATION="eastus"
-* CLIENT_ID="8b1fe80d-d185-45dc-b711-6e1c6ad0b243"
-* CLIENT_SECRET="9wB8Q~S2mlaN7.AI2ZH0tIcenSQ5uyLN-TNBzasz"
-* TENANT_ID="339e2a15-710e-4162-ab7e-8d1199b663b9"
+* RESTAURANTS_RESOURCE_GROUP_LOCATION="<Location>"
+* CLIENT_ID="<Application (client) ID>"
+* CLIENT_SECRET="<restaurants-sp-secret of restaurants-sp>"
+* TENANT_ID="<Directory (tenant) ID of restaurants-sp>"
 * AKS_CLUSTER_NAME="restaurants-aks"
 
-7. Open **Bash** terminal from the **Azure portal** and run **az login** command, enter the **code** you get in the https://microsoft.com/devicelogin, complete the authentication and choose the relevant subscription
+7. Update the provider client_id = "<Application (client) ID>" in the **main.tf** Terraform file which was cloned from the repo
+
+8. Open **Bash** terminal from the **Azure portal** and run **az login** command, enter the **code** you get in the https://microsoft.com/devicelogin, complete the authentication and choose the relevant subscription
 ![image](https://github.com/user-attachments/assets/2e82b406-7135-4758-ae0c-350cf20241e1)
 
-8. **Upload** all the files from **Terraform-aks-acr-restaurants** to Bash terminal in the Azure portal:
+9. **Upload** all the files from **Terraform-aks-acr-restaurants** to Bash terminal in the Azure portal:
 ![image](https://github.com/user-attachments/assets/fcd7d2a2-c186-4db7-bfad-e68974d143c3)
 ![image](https://github.com/user-attachments/assets/6845b512-c252-42ce-9e89-3a4c0f2ada86)
 ![image](https://github.com/user-attachments/assets/b883fa5e-ba64-4b58-b5d1-07fe0314d318)
 
-9. Run the following command and verify there are no errors:
+10. Run the following command and verify there are no errors:
 * `chmod +x restaurants-installation.sh`
 * `dos2unix restaurants-installation.sh`
 * `./restaurants-installation.sh`
 
-10. Create GitHub secrets + take the username and password of the ACR and update it in the secrets
+11. Create GitHub secrets + take the username and password of the ACR and update it in the secrets
 ![image](https://github.com/user-attachments/assets/03627b5f-b390-41cd-ad9b-70c781f5f64d)
 The GitHub secrets names are:
 * AZURE_ACR_PASSWORD
@@ -73,16 +75,16 @@ The value of the AZURE_CREDENTIALS should be as the following:
 
 ![image](https://github.com/user-attachments/assets/5f0154a7-092a-43a4-b20f-1d63b6ec4469)
 
-11. Perform git push to trigger the CI/CD process
+12. Perform git push to trigger the CI/CD process
 
-12. Find the restaurants-app service external IP by running: **kubectl get svc -n default**
+13. Find the restaurants-app service external IP by running: **kubectl get svc -n default**
 
 ![image](https://github.com/user-attachments/assets/5214e6c9-d439-401f-9478-d53c06f46804)
 > > **Note:** This command will work if you installed **kubectl** and perform **Connect to restaurants-aks**
 
 ![image](https://github.com/user-attachments/assets/da67a167-229d-4dcc-8ed0-ec9a16a01048)
 
-13. Build the URL as the following example and test the application in the browser
+14. Build the URL as the following example and test the application in the browser
 
 `http://<External IP>.nip.io/recommend?style=American&vegetarian=false`
 
