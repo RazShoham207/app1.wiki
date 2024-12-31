@@ -4,7 +4,7 @@
 - [Home](Home)
 - [Installation](https://github.com/RazShoham207/app1/wiki/Installation)
 - [Connect to restaurants‐aks](https://github.com/RazShoham207/app1/wiki/Connect-to-restaurants%E2%80%90aks)
-- [Usage](Usage)
+- [[Usage](Usage)](https://github.com/RazShoham207/app1/wiki/Restaurant-Recommendation-%E2%80%90-Application-code)
 - [Configuration](Configuration)
 - [Advanced Topics](Advanced-Topics)
   - [Customization](Customization)
