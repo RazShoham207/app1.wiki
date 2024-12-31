@@ -62,6 +62,7 @@ restaurants = [
     Restaurant("Very Late Night Diner", "American", "222 Night St", "11:00", "03:00", False, True),
     Restaurant("Very very Late Night Diner", "American", "333 Night St", "12:00", "04:00", False, True),
     Restaurant("Very very Late Night Diner", "American", "333 Night St", "12:00", "05:00", False, True),
+    Restaurant("Day time", "American", "333 Night St", "08:00", "16:00", False, True),
     # Add more restaurants as needed
 ]
 ```
