@@ -2,7 +2,7 @@
 # Table of Contents
 
 - [Home](Home)
-- [Getting Started](Getting-Started)
+- [Installation](https://github.com/RazShoham207/app1/wiki/Installation)
 - [Installation](Installation)
 - [Usage](Usage)
 - [Configuration](Configuration)
