@@ -66,29 +66,29 @@ The GitHub secrets names are:
 * AZURE_CREDENTIALS
 The value of the AZURE_CREDENTIALS should be as the following:
 
-{
-	"clientId": "<Application (client) ID of restaurants-sp>",
-	"clientSecret": "<restaurants-sp-secret from step 3>",
-	"tenantId": "<Directory (tenant) ID of restaurants-sp>",
-	"subscriptionId": "<Subscription ID>"
-}
+![image](https://github.com/user-attachments/assets/6a17d5fc-cc20-411d-9f92-2d2a8d325383)
+
 
 ![image](https://github.com/user-attachments/assets/4887dd6a-5d50-4409-947c-ef3f09b8214d)
 
 ![image](https://github.com/user-attachments/assets/5f0154a7-092a-43a4-b20f-1d63b6ec4469)
 
-10. Perform git push to trigger the CI/CD process
+11. Perform git push to trigger the CI/CD process
 
-Add the **AcrPull** permission to the **restaurants-sp** service principal on the **restaurantsacr** Azure Container Registry
-![image](https://github.com/user-attachments/assets/89140fb3-ecfe-47bc-a536-82bfb82839dc)
-![image](https://github.com/user-attachments/assets/9efdc5fe-8071-436f-a2e6-ebdac20dd379)
-or
-![image](https://github.com/user-attachments/assets/e4a3265c-e9cb-4c89-8d42-c536ef831ffa)
+12. Find the restaurants-app service external IP by running: **kubectl get svc -n default**
 
+> > **Note:** This command will work if you installed **kubectl** and perform **Connect to restaurants-aks**
+![image](https://github.com/user-attachments/assets/da67a167-229d-4dcc-8ed0-ec9a16a01048)
 
 
+![image](https://github.com/user-attachments/assets/5214e6c9-d439-401f-9478-d53c06f46804)
+ 
 
-find the external IP of the load balancer
+
+
+
+
+
 
 Build the URL and test the application in the browser
 
