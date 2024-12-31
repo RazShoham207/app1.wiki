@@ -47,6 +47,8 @@ in the left menu
 
 7. Update the provider client_id = "<Application (client) ID>" in the **main.tf** Terraform file which was cloned from the repo
 
+> > **Note: Do not change the variables that contain names**
+
 8. Open **Bash** terminal from the **Azure portal** and run **az login** command, enter the **code** you get in the https://microsoft.com/devicelogin, complete the authentication and choose the relevant subscription
 ![image](https://github.com/user-attachments/assets/2e82b406-7135-4758-ae0c-350cf20241e1)
 
