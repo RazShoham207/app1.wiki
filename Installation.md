@@ -53,9 +53,9 @@ in the left menu
 ![image](https://github.com/user-attachments/assets/2e82b406-7135-4758-ae0c-350cf20241e1)
 
 9. **Upload** all the files from **Terraform-aks-acr-restaurants** to Bash terminal in the Azure portal:
-![image](https://github.com/user-attachments/assets/fcd7d2a2-c186-4db7-bfad-e68974d143c3)
-![image](https://github.com/user-attachments/assets/6845b512-c252-42ce-9e89-3a4c0f2ada86)
-![image](https://github.com/user-attachments/assets/b883fa5e-ba64-4b58-b5d1-07fe0314d318)
+![image](https://github.com/user-attachments/assets/a45497b5-068c-4453-aafd-a7dcaa8672f5)
+![image](https://github.com/user-attachments/assets/7cb4b361-8c1e-43c1-8d44-b36bf04970bd)
+![image](https://github.com/user-attachments/assets/2cf3a5fb-bdb5-4cb2-8660-14f3116b192d)
 
 10. Run the following command and verify there are no errors:
 * `chmod +x restaurants-installation.sh`
