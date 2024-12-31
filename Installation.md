@@ -77,19 +77,13 @@ The value of the AZURE_CREDENTIALS should be as the following:
 
 12. Find the restaurants-app service external IP by running: **kubectl get svc -n default**
 
+![image](https://github.com/user-attachments/assets/5214e6c9-d439-401f-9478-d53c06f46804)
 > > **Note:** This command will work if you installed **kubectl** and perform **Connect to restaurants-aks**
+
 ![image](https://github.com/user-attachments/assets/da67a167-229d-4dcc-8ed0-ec9a16a01048)
 
+13. Build the URL as the following example and test the application in the browser
 
-![image](https://github.com/user-attachments/assets/5214e6c9-d439-401f-9478-d53c06f46804)
- 
-
-
-
-
-
-
-
-Build the URL and test the application in the browser
+`http://<External IP>.nip.io/recommend?style=American&vegetarian=false`
 
 
