@@ -25,21 +25,39 @@ in the left menu
 * Add Description (for exampe: restaurants-sp-secret), choose Expires and click 
 ![image](https://github.com/user-attachments/assets/1d77613a-ae56-4689-97b3-ac0a3e0c7444)
 
-5. Associate the **restaurants-sp** application with the Azure subscriptions
+5. Associate the **restaurants-sp** application with the Azure Subscriptions
 
-Check Subscription Association: Ensure that the Service Principal (8b1fe80d-d185-45dc-b711-6e1c6ad0b243) is associated with at least one Azure subscription. You can do this by assigning the Service Principal to a role within a subscription. Here’s how:
+* Go to the Azure Portal and sign in
+* Navigate to your Subscription
+* Click on **Access control (IAM)**
+* Click on **Add** and then select **Add role assignment**
+* Select **Contributor** rule in the **Privileged administrator roles** tab and click **Next**
+![image](https://github.com/user-attachments/assets/3a7127f8-714a-473e-b448-dfceebddf4e1)
+* Select **Azure AD user, group, or service principal** and click on the 
+![image](https://github.com/user-attachments/assets/d8dfbe5f-6a50-4184-bd53-dfda13c0fb8b)
+link
+* Search for the **restaurants-sp** Service Principal, select it and click on 
+![image](https://github.com/user-attachments/assets/ffdf0546-48be-470d-a5d5-a9b9d6aed8c5)
+![image](https://github.com/user-attachments/assets/7f3c860f-8677-44b0-a9bf-efa60854bf0e)
+* Click on **Next**
+* Click on the ![image](https://github.com/user-attachments/assets/92062f12-44f0-4547-839c-4a48c75ef2bc)
+* Click on **Add** and then select **Add role assignment**
+* Select **User Access Administrator** rule in the **Privileged administrator roles** tab and click **Next**
+![image](https://github.com/user-attachments/assets/c81f4543-9d3d-4a07-854f-35e49ab9b19e)
+* Select **Azure AD user, group, or service principal** and click on the 
+![image](https://github.com/user-attachments/assets/d8dfbe5f-6a50-4184-bd53-dfda13c0fb8b)
+link
+* Search for the **restaurants-sp** Service Principal, select it and click on 
+![image](https://github.com/user-attachments/assets/ffdf0546-48be-470d-a5d5-a9b9d6aed8c5)
+![image](https://github.com/user-attachments/assets/d6b14fab-eaa2-4a1b-bff9-59fe919d2b8b)
+* Click on **Next**
+* Select **Allow user to assign all roles except privileged administrator roles Owner, UAA, RBAC (Recommended) ** and click **Next**
+* Click on the ![image](https://github.com/user-attachments/assets/92062f12-44f0-4547-839c-4a48c75ef2bc)
 
-Go to the Azure Portal and sign in.
 
-Navigate to your subscription.
 
-Click on "Access control (IAM)".
 
-Click on "Add" and then select "Add role assignment".
-
-Choose a role that provides the necessary permissions (e.g., Contributor).
-
-Select "Azure AD user, group, or service principal" and search for the Service Principal by its name **restaurants-sp**.
+ 
 
 Save the role assignment.
 
