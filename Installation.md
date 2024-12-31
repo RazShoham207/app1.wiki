@@ -27,6 +27,10 @@ in the left menu
 
 5. Associate the **restaurants-sp** application with the Azure Subscriptions
 
+* Run the following commands:
+`az login`
+`az role assignment create --assignee $CLIENT_ID --role Owner --scope /subscriptions/$SUBSCRIPTION_ID`
+
 * Go to the Azure Portal and sign in
 * Navigate to your Subscription
 * Click on **Access control (IAM)**
