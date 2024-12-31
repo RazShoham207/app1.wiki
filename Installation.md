@@ -48,7 +48,7 @@ in the left menu
 7. Open **Bash** terminal from the **Azure portal** and run **az login** command, enter the **code** you get in the https://microsoft.com/devicelogin, complete the authentication and choose the relevant subscription
 ![image](https://github.com/user-attachments/assets/2e82b406-7135-4758-ae0c-350cf20241e1)
 
-8. Copy all the files from **Terraform-aks-acr-restaurants** to Bash terminal in the Azure portal:
+8. **Upload** all the files from **Terraform-aks-acr-restaurants** to Bash terminal in the Azure portal:
 ![image](https://github.com/user-attachments/assets/fcd7d2a2-c186-4db7-bfad-e68974d143c3)
 ![image](https://github.com/user-attachments/assets/6845b512-c252-42ce-9e89-3a4c0f2ada86)
 ![image](https://github.com/user-attachments/assets/b883fa5e-ba64-4b58-b5d1-07fe0314d318)
@@ -58,17 +58,26 @@ in the left menu
 * `dos2unix restaurants-installation.sh`
 * `./restaurants-installation.sh`
 
-Create GitHub secrets + take the username and password of the ACR and update it in the secrets
+10. Create GitHub secrets + take the username and password of the ACR and update it in the secrets
 ![image](https://github.com/user-attachments/assets/03627b5f-b390-41cd-ad9b-70c781f5f64d)
+The GitHub secrets names are:
+* AZURE_ACR_PASSWORD
+* AZURE_ACR_USERNAME
+* AZURE_CREDENTIALS
+The value of the AZURE_CREDENTIALS should be as the following:
 
-![image](https://github.com/user-attachments/assets/5f0154a7-092a-43a4-b20f-1d63b6ec4469)
+{
+	"clientId": "<Application (client) ID of restaurants-sp>",
+	"clientSecret": "<restaurants-sp-secret from step 3>",
+	"tenantId": "<Directory (tenant) ID of restaurants-sp>",
+	"subscriptionId": "<Subscription ID>"
+}
+
 ![image](https://github.com/user-attachments/assets/4887dd6a-5d50-4409-947c-ef3f09b8214d)
 
+![image](https://github.com/user-attachments/assets/5f0154a7-092a-43a4-b20f-1d63b6ec4469)
 
-
-Perform git push
-
-Check the CI / CD process
+10. Perform git push to trigger the CI/CD process
 
 Add the **AcrPull** permission to the **restaurants-sp** service principal on the **restaurantsacr** Azure Container Registry
 ![image](https://github.com/user-attachments/assets/89140fb3-ecfe-47bc-a536-82bfb82839dc)
