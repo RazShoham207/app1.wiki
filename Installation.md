@@ -45,6 +45,8 @@ in the left menu
 * TENANT_ID="<Directory (tenant) ID of restaurants-sp>"
 * AKS_CLUSTER_NAME="restaurants-aks"
 
+> > **Note: Do not change the variables that describe names. The names are located as hard-coded in some other files.**
+
 7. Open **Bash** terminal from the **Azure portal** and run **az login** command, enter the **code** you get in the https://microsoft.com/devicelogin, complete the authentication and choose the relevant subscription
 ![image](https://github.com/user-attachments/assets/2e82b406-7135-4758-ae0c-350cf20241e1)
 
