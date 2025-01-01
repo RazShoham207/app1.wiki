@@ -102,11 +102,11 @@ def recommend_restaurant():
 - **/recommend Endpoint**: Handles GET requests to recommend restaurants based on style and vegetarian preferences.
 - **Parameters**: 
 
-style
+**style**
 
  and 
 
-vegetarian
+**vegetarian**
 
  are optional query parameters.
 - **Filtering**: Filters restaurants based on the provided style and vegetarian preferences.
